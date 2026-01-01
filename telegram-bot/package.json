@@ -13,22 +13,22 @@
   "license": "ISC",
   "dependencies": {
     "awilix": "^4.2.3",
-    "bcrypt": "^3.0.7",
+    "bcrypt": "^5.0.0",
     "bluebird": "^3.7.2",
     "chalk": "^2.4.2",
     "dotenv": "^8.2.0",
     "figlet": "^1.2.4",
     "generate-password": "^1.4.2",
-    "inquirer": "^6.5.0",
+    "inquirer": "^13.1.0",
     "lodash": "^4.17.15",
-    "log4js": "^4.5.1",
+    "log4js": "^6.4.0",
     "moment": "^2.24.0",
-    "node-telegram-bot-api": "^0.30.0",
-    "redis": "^2.8.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "redis": "^3.1.1",
     "socks5-https-client": "^1.2.1"
   },
   "devDependencies": {
-    "nodemon": "^1.19.1",
-    "standard": "^13.1.0"
+    "nodemon": "^3.1.11",
+    "standard": "^17.1.2"
   }
 }
